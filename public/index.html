@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎓 AI Study Assistant</h1>
+        <p>Your personal AI-powered learning companion</p>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Welcome, Student! 👋</h2>
+            <p>What would you like to study today?</p>
+        </section>
+
+        <section class="features">
+
+            <div class="card">
+                <h2>🤖 AI Chatbot</h2>
+                <p>Ask questions and get instant explanations.</p>
+                <button onclick="openFeature('chat')">Start Chat</button>
+            </div>
+
+            <div class="card">
+                <h2>📚 Notes Generator</h2>
+                <p>Generate easy-to-understand study notes.</p>
+                <button onclick="openFeature('notes')">Create Notes</button>
+            </div>
+
+            <div class="card">
+                <h2>📄 PDF Summarizer</h2>
+                <p>Summarize your study materials.</p>
+                <button onclick="openFeature('pdf')">Upload PDF</button>
+            </div>
+
+            <div class="card">
+                <h2>📝 Quiz Generator</h2>
+                <p>Test your knowledge with quizzes.</p>
+                <button onclick="openFeature('quiz')">Start Quiz</button>
+            </div>
+
+        </section>
+    </main>
+<section class="chatbot" id="chatbot">
+    <h2>🤖 StudyBot - Your AI Tutor</h2>
+
+    <div class="chat-box" id="chatBox">
+        <p>Hello! 👋 I'm StudyBot. What would you like to learn today?</p>
+    </div>
+
+    <input type="text" id="userInput" placeholder="Ask me anything...">
+
+    <button onclick="sendMessage()">Send</button>
+</section>
+    <footer>
+        <p>AI Study Assistant | Built for Smarter Learning 🚀</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
