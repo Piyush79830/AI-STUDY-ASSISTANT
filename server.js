@@ -18,6 +18,7 @@ const limiter = rateLimit({
         error: 'Too many requests. Please try again later.'
     }
 });
+console.log("Gemini API key loaded:",!!process.env.GEMINI-API-KEY);
 const ai = new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY
 });
